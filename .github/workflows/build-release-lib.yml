@@ -30,7 +30,7 @@ jobs:
   build:
     uses: ks-no/github-actions-public/.github/workflows/java-library-maven-central-build.yml@main
     with:
-      java_version: 'java17'
+      java_version: 'java21'
       semver_increment: ${{ inputs.semver_increment }}
       version: ${{ inputs.version }}
       is_release: ${{ inputs.is_release }}
